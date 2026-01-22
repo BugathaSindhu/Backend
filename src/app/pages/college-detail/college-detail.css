@@ -1,0 +1,18 @@
+.detail-card {
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.college-banner {
+  height: 220px;
+  object-fit: cover;
+}
+
+mat-card-title {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+mat-card-subtitle {
+  color: gray;
+}

@@ -1,0 +1,25 @@
+<h2>Colleges</h2>
+
+<mat-form-field appearance="outline" class="search-box">
+  <mat-label>Search College</mat-label>
+  <input matInput [(ngModel)]="searchText" />
+</mat-form-field>
+
+<div class="card-container">
+  <mat-card
+    class="college-card"
+    *ngFor="let college of filteredColleges"
+    (click)="openCollege(college.id)"
+  >
+    <mat-card-title>{{ college.name }}</mat-card-title>
+    <mat-card-content>
+      <p>{{ college.location }}</p>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-raised-button color="primary">
+        View Details
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>
